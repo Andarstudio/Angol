@@ -1,4 +1,5 @@
 using System;
+using System.Net.Http;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using Angol.HTML;
@@ -24,7 +25,7 @@ internal static class Program
 
         try
         {
-            using var client = new AngolHttpClient();
+            var client = new AngolHttpClient();
             Console.WriteLine("Requesting: " + uri);
             AngolHttpResponse response = await client.NavigateAsync(uri).ConfigureAwait(false);
 
