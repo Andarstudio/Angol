@@ -71,12 +71,17 @@ namespace Angol.Network
                             output.Write(buffer, 0, read);
                         }
 
+                        var finalUri = response.RequestMessage != null && response.RequestMessage.RequestUri != null
+                            ? response.RequestMessage.RequestUri
+                            : uri;
+                        var contentType = response.Content.Headers.ContentType != null
+                            ? response.Content.Headers.ContentType.ToString()
+                            : string.Empty;
+
                         return new AngolHttpResponse(
                             response.StatusCode,
-                            response.RequestMessage != null ? response.RequestMessage.RequestUri : uri,
-                            response.Content.Headers.ContentType != null
-                                ? response.Content.Headers.ContentType.ToString()
-                                : null,
+                            finalUri,
+                            contentType,
                             output.ToArray());
                     }
                 }

@@ -3,7 +3,9 @@
   <PropertyGroup>
     <TargetFrameworks>net48;net10.0</TargetFrameworks>
     <Prefer32Bit>false</Prefer32Bit>
-    <OutputType>Exe</OutputType>
+    <!-- This project currently provides a compile-time integration target.
+         Switch to Exe when the public parser/query demonstration is implemented. -->
+    <OutputType>Library</OutputType>
   </PropertyGroup>
 
   <ItemGroup>
