@@ -1,15 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net48;net10.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
     <Prefer32Bit>false</Prefer32Bit>
-    <!-- This project currently provides a compile-time integration target.
-         Switch to Exe when the public parser/query demonstration is implemented. -->
-    <OutputType>Library</OutputType>
   </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\Angol.HTML\Angol.HTML.csproj" />
+    <ProjectReference Include="..\..\src\Angol.Network\Angol.Network.csproj" />
   </ItemGroup>
 
 </Project>
