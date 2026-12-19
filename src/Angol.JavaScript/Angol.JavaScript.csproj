@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>Angol.JavaScript</RootNamespace>
+    <AssemblyName>Angol.JavaScript</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Angol.DOM\Angol.DOM.csproj" />
+  </ItemGroup>
+
+</Project>

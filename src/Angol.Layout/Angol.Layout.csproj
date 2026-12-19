@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>Angol.Layout</RootNamespace>
+    <AssemblyName>Angol.Layout</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Angol.Style\Angol.Style.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>Angol.DOM</RootNamespace>
+    <AssemblyName>Angol.DOM</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Angol.Core\Angol.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Angol.HTML" />
+    <InternalsVisibleTo Include="Angol.Tests" />
+  </ItemGroup>
+
+</Project>
